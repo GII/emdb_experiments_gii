@@ -725,7 +725,7 @@ def test_goals_learned_from_drive_rewards_are_linked_to_their_drive(standard):
 
 
 @pytest.mark.req("GOAL-4")
-@pytest.mark.xfail(strict=True, reason="Known issue: tareas_pendientes.md §1 #44: the goals that "
+@pytest.mark.xfail(strict=True, reason="Known defect: tareas_pendientes.md §1 #44: the goals that "
                    "PolicyEffectanceExternal creates for external effects are linked to no drive and no goal")
 def test_every_goal_is_linked_to_a_drive_or_to_a_goal(standard):
     unlinked = [goal for goal in standard.nodes("Goal")
